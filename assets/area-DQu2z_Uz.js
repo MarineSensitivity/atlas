@@ -1,0 +1,1 @@
+import{o as e,r as t}from"./types-BVw4D0sJ.js";var n=Math.PI/180*6371.0088;function r(t){let n=0,r=0;for(let i of e(t))for(let e of i)for(let[,t]of e)n+=t,r++;return r?n/r:0}function i(e){let i=t(e),a=n*Math.cos(r(e)*Math.PI/180);return i*n*Math.abs(a)}export{i as t};

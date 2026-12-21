@@ -77,26 +77,34 @@
     });
 
   // --- session.json: the one same-origin fetch, and the one door into preview (D6) ----
-  // started now, but only AWAITED when a restricted release is in play (below), so the
-  // public path never blocks on it. 404 / network error / bad JSON / no preview key = public.
-  var session = fetch("session.json", { cache: "no-cache" })
-    .then(function (r) {
-      if (!r.ok) return { preview: false, raw: null };
-      return r
-        .json()
-        .then(function (body) {
-          return {
-            preview: !!(body && typeof body === "object" && body.preview === true),
-            raw: body,
-          };
+  // requested only when deciding the page needs it (requiresSession below: a version in the
+  // path, the preview host's shape, or a restricted release in play), so the public host, where
+  // the file never exists, never asks for it and logs no 404 (MS-02, 0.13.0). The public path
+  // never blocks on it. 404 / network error / bad JSON / no preview key = public.
+  var PUBLIC_SESSION = { preview: false, raw: null };
+  var sessionP = null;
+  function session() {
+    return (sessionP =
+      sessionP ||
+      fetch("session.json", { cache: "no-cache" })
+        .then(function (r) {
+          if (!r.ok) return PUBLIC_SESSION;
+          return r
+            .json()
+            .then(function (body) {
+              return {
+                preview: !!(body && typeof body === "object" && body.preview === true),
+                raw: body,
+              };
+            })
+            .catch(function () {
+              return PUBLIC_SESSION;
+            });
         })
         .catch(function () {
-          return { preview: false, raw: null };
-        });
-    })
-    .catch(function () {
-      return { preview: false, raw: null };
-    });
+          return PUBLIC_SESSION;
+        }));
+  }
 
   // --- the access gate (mirrors src/lib/release/access.ts) ----------------------------
   function accessOf(rows, ver) {
@@ -183,7 +191,7 @@
   var decision = Promise.all([latest, versions]).then(function (r) {
     var lat = r[0];
     var rows = r[1];
-    var gated = requiresSession(rows, requested, lat, pathVer) ? session : Promise.resolve(null);
+    var gated = requiresSession(rows, requested, lat, pathVer) ? session() : Promise.resolve(null);
     return gated.then(function (sess) {
       var d = decide(requested, lat, rows, sess);
       d.base = dataBase(d.ver, sess);
@@ -212,31 +220,34 @@
       return d.base;
     }),
     versions: versions,
-    session: session,
+    // the session the decision read; public when it read none (the file was never requested)
+    session: decision.then(function () {
+      return sessionP || PUBLIC_SESSION;
+    }),
     manifest: releaseJSON("manifest.json"),
     boot: releaseJSON("app/boot.json"),
   };
 })();
     </script>
-    <script type="module" crossorigin src="./assets/report-CHjIalW3.js"></script>
+    <script type="module" crossorigin src="./assets/report-ClLO-I-a.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dd_uD5pT.js">
-    <link rel="modulepreload" crossorigin href="./assets/instance-BCWYAM28.js">
+    <link rel="modulepreload" crossorigin href="./assets/instance-8hIIj3UR.js">
     <link rel="modulepreload" crossorigin href="./assets/storage-BsC7M91M.js">
-    <link rel="modulepreload" crossorigin href="./assets/scope-DKwshgPc.js">
-    <link rel="modulepreload" crossorigin href="./assets/Legend-BSWqnbv6.js">
+    <link rel="modulepreload" crossorigin href="./assets/scope-Bs_Mw92R.js">
+    <link rel="modulepreload" crossorigin href="./assets/types-BVw4D0sJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/placeCodec-CHAsQoYS.js">
+    <link rel="modulepreload" crossorigin href="./assets/Legend-B6wxy5kU.js">
     <link rel="modulepreload" crossorigin href="./assets/sealVisibility-EdMwmwVu.js">
-    <link rel="modulepreload" crossorigin href="./assets/unwrap-uQM04uQy.js">
-    <link rel="modulepreload" crossorigin href="./assets/placeCodec-BRkpVNt5.js">
     <link rel="modulepreload" crossorigin href="./assets/sql-nwUU-ry9.js">
-    <link rel="modulepreload" crossorigin href="./assets/zoneStats-D7UthJQW.js">
-    <link rel="modulepreload" crossorigin href="./assets/boot-B9esV5BW.js">
-    <link rel="modulepreload" crossorigin href="./assets/speciesLoad-CO25bBd3.js">
-    <link rel="modulepreload" crossorigin href="./assets/docsUrl-DBMoRfjC.js">
-    <link rel="modulepreload" crossorigin href="./assets/coverage-DdMSBKTN.js">
-    <link rel="modulepreload" crossorigin href="./assets/sources-DMa5R_tv.js">
-    <link rel="modulepreload" crossorigin href="./assets/results-ClcfxQRj.js">
-    <link rel="modulepreload" crossorigin href="./assets/area-4xvkzhOR.js">
-    <link rel="modulepreload" crossorigin href="./assets/species-DNSgVJq2.js">
+    <link rel="modulepreload" crossorigin href="./assets/zoneStats-oyMiNlVU.js">
+    <link rel="modulepreload" crossorigin href="./assets/boot-BLwI4QEt.js">
+    <link rel="modulepreload" crossorigin href="./assets/speciesLoad-aWH28jpo.js">
+    <link rel="modulepreload" crossorigin href="./assets/docsUrl-Blf0SHxX.js">
+    <link rel="modulepreload" crossorigin href="./assets/coverage-C0RSaGry.js">
+    <link rel="modulepreload" crossorigin href="./assets/sources-8TJe5tAI.js">
+    <link rel="modulepreload" crossorigin href="./assets/results-D4lgw3QO.js">
+    <link rel="modulepreload" crossorigin href="./assets/area-DQu2z_Uz.js">
+    <link rel="modulepreload" crossorigin href="./assets/species-tFjPRGYd.js">
     <link rel="stylesheet" crossorigin href="./assets/scope-BNY99yiw.css">
     <link rel="stylesheet" crossorigin href="./assets/Legend-C8ls6IF8.css">
     <link rel="stylesheet" crossorigin href="./assets/report-qQenBkyD.css">
