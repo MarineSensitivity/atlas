@@ -1,3 +1,17 @@
+# atlas 0.16.0
+
+- **Builds from oceanmetrics/atlas v0.18.0** (2026-12-21; v0.16.0 before). The rail reads Layers · Details · Summarize ·
+  Report, as on the Ocean Metrics Atlas: Summarize holds the places (the place list, ending in "Report on these
+  places") and, on the Scores lens, the ranked Program Areas table (it was the Table tool); Report is the report alone.
+  Old `tool=table`, `tool=places` and `tool=report` links open the matching view. Every "Pick from gazetteer" opens the
+  shared picker dialog (on BOEM's Program Areas first), replacing the old select of collections. In Layers, "Place
+  boundaries" expands like Outlines in both lenses: what it is, the boundaries drawn with their counts, and "Add
+  boundaries". From v0.17.0: the All US waters flower says it is the union of the region outlines (97.9% of U.S.
+  waters, so it scores below the national total), BOEM:PA:ALB draws as one shape across 180, and no seam line runs
+  along 180 through ALA, BOW or Papahanaumokuakea. The top bar still searches regions and Program Areas, not the
+  gazetteer (`places.search: false`). Acceptance: the live Scores rail shows Summarize, Pick from gazetteer opens the
+  dialog, and the v11 All US waters flower shows 8 petals.
+
 # atlas 0.15.0
 
 - **Builds from oceanmetrics/atlas v0.16.0** (2026-12-21; v0.15.0 before): the place picker is on
