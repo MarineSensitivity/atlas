@@ -1,3 +1,11 @@
+# atlas 0.12.0
+
+- **Builds from oceanmetrics/atlas v0.13.0** (2026-12-21; v0.6.2 before): everything the Ocean Metrics Atlas gained
+  since November reaches this site, among it the place picker (the gazetteer's collections by theme, one search,
+  up to 50 places, `?place=` links), the Marine Regions layers in the picker, sanctuary ids `ONMS:`, and the links to
+  each place's page in Places. Acceptance as for every pin: the live Scores picker lists its layer groups, and the
+  v11 All US waters flower shows 8 petals.
+
 # atlas 0.11.4
 
 - **Builds from oceanmetrics/atlas v0.6.2** (2026-11-12; v0.6.1 plus the instance size budget 472 -> 474 KB, which v0.6.1 overran by 59 B): the Scores flower keeps Flora (primary
