@@ -1,3 +1,9 @@
+# atlas 0.16.1
+
+- **Builds from oceanmetrics/atlas v0.18.1** (2026-12-21; v0.18.0 before): `@oceanmetrics/places-ui` 0.3.2, so on a phone
+  the pager of Pick from gazetteer and the place picker stays in view while the table is, and a page turn starts at the
+  first row. Size 474.2 of 476 KB, unchanged.
+
 # atlas 0.16.0
 
 - **Builds from oceanmetrics/atlas v0.18.0** (2026-12-21; v0.16.0 before). The rail reads Layers · Details · Summarize ·
