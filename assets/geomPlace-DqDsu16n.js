@@ -1,0 +1,1 @@
+import{r as e}from"./placeCodec-uNivhRxM.js";import{t}from"./analysisGeometry-C_OrkDyd.js";function n(n,r){return{kind:`geom`,name:e(r.trim())||`Place`,geometry:t(n)}}export{n as t};
