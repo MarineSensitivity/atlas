@@ -1,3 +1,12 @@
+# atlas 0.14.0
+
+- **Builds from oceanmetrics/atlas v0.15.0** (2026-12-21; v0.14.0 before): the place picker uses
+  `@oceanmetrics/places-ui` 0.2.0 directly, so the Atlas's own adapters around it are gone. In the picker, the
+  "drawn" mark is a dashed pill after the title, the chosen places sit beside the buttons (above them on a phone),
+  a gazetteer that cannot be read is said so with Try again, and the picker map's credit is the linked attribution.
+  Acceptance as for every pin: the live Scores picker lists its layer groups, and the v11 All US waters flower
+  shows 8 petals.
+
 # atlas 0.13.0
 
 - **Builds from oceanmetrics/atlas v0.14.0** (2026-12-21; v0.13.0 before): the place picker is now the shared
