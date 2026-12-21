@@ -1,3 +1,12 @@
+# atlas 0.15.0
+
+- **Builds from oceanmetrics/atlas v0.16.0** (2026-12-21; v0.15.0 before): the place picker is on
+  `@oceanmetrics/places-ui` 0.3.1 and `@oceanmetrics/places` 0.7.0. Its search forgives a typo and says "8 of 250
+  places"; beside a collection's table the map keeps the pane's height while the table scrolls with its pager in view
+  (it had grown to the table's height), and on a phone it is a band above the table; in the Layers panel "Choose all"
+  draws a boundary whole as one chip with its places lit on the map. Acceptance as for every pin: the live Scores
+  picker lists its layer groups, and the v11 All US waters flower shows 8 petals.
+
 # atlas 0.14.0
 
 - **Builds from oceanmetrics/atlas v0.15.0** (2026-12-21; v0.14.0 before): the place picker uses
