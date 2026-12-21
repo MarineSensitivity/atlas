@@ -1,1 +1,0 @@
-import"./scope-Bs_Mw92R.js";import{u as e}from"./instance-8hIIj3UR.js";var t=[`oceanmetrics`,`obis`,`mst-v7`,`mst-v8`,`external`,`unlisted`],n=e=>t.includes(e),r=e.catalog.groups.filter(e=>n(e.id));Object.fromEntries(t.map(e=>[e,r.find(t=>t.id===e)?.label??e])),[...r.map(e=>e.id),...t.filter(e=>!r.some(t=>t.id===e))];

@@ -1,1 +1,0 @@
-import{r as e}from"./placeCodec-CHAsQoYS.js";import{t}from"./analysisGeometry-sxn2E1vh.js";function n(n,r){return{kind:`geom`,name:e(r.trim())||`Place`,geometry:t(n)}}export{n as t};
