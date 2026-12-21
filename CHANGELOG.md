@@ -1,3 +1,11 @@
+# atlas 0.13.0
+
+- **Builds from oceanmetrics/atlas v0.14.0** (2026-12-21; v0.13.0 before): the place picker is now the shared
+  `@oceanmetrics/places-ui` element, the same one the other Ocean Metrics apps take. Its search also finds places by
+  name (one hit per place, "also in N other collections"), chosen places show as removable chips, and the count and
+  cap read as the package words them ("18 places · 2 chosen"). Acceptance as for every pin: the live Scores picker
+  lists its layer groups, and the v11 All US waters flower shows 8 petals.
+
 # atlas 0.12.0
 
 - **Builds from oceanmetrics/atlas v0.13.0** (2026-12-21; v0.6.2 before): everything the Ocean Metrics Atlas gained
