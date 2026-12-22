@@ -1,3 +1,11 @@
+# atlas 0.17.0
+
+- **Builds from oceanmetrics/atlas v0.19.0** (2026-12-22; v0.18.1 before). The legend's colour scale is the Ocean
+  Metrics platform's (`<om-ramp>`, `@oceanmetrics/map` 0.5), the scale of its places pages and Dashboards Map: the bar with
+  ticks at its ends and the clicked value marked, the histogram above. The legend is 320 px wide on the map. On a phone,
+  the Legend dialog of the Collections lens was empty and now shows the legend, with the scale as wide as the dialog. Size
+  474.1 of 476 KB.
+
 # atlas 0.16.1
 
 - **Builds from oceanmetrics/atlas v0.18.1** (2026-12-21; v0.18.0 before): `@oceanmetrics/places-ui` 0.3.2, so on a phone
