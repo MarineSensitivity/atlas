@@ -1,3 +1,10 @@
+# atlas 0.17.3
+
+- **Builds from oceanmetrics/atlas v0.21.0** (2026-12-22; v0.20.0 before). The Layers tab's "Data" row is now named
+  "Atlas layer" ("Data layer · GeoTIFF" is "Atlas layer · GeoTIFF"), the words the Ocean Metrics instance uses beside its
+  environmental layer; links are unchanged. The environmental layer itself, its popup value and its legend are built for
+  the Ocean Metrics instance only.
+
 # atlas 0.17.2
 
 - **Builds from oceanmetrics/atlas v0.20.0** (2026-12-22; v0.19.1 before). A page left open over a deploy now reloads
