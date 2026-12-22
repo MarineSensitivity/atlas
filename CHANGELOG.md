@@ -1,3 +1,8 @@
+# atlas 0.17.1
+
+- **Builds from oceanmetrics/atlas v0.19.1** (2026-12-22; v0.19.0 before): `@oceanmetrics/map` 0.5.2, so the legend's colour
+  scale keeps its colours in Windows high contrast (forced colors) and in print.
+
 # atlas 0.17.0
 
 - **Builds from oceanmetrics/atlas v0.19.0** (2026-12-22; v0.18.1 before). The legend's colour scale is the Ocean
