@@ -1,3 +1,10 @@
+# atlas 0.17.2
+
+- **Builds from oceanmetrics/atlas v0.20.0** (2026-12-22; v0.19.1 before). A page left open over a deploy now reloads
+  itself once into the new build when a part it loads has been removed, instead of failing (`@oceanmetrics/nav` 0.6.0).
+  v0.20.0's data layer (a gridded layer under the map, from a URL too, with opacity, order, swipe and side by side) is
+  built for the Ocean Metrics instance only: this instance does not have it.
+
 # atlas 0.17.1
 
 - **Builds from oceanmetrics/atlas v0.19.1** (2026-12-22; v0.19.0 before): `@oceanmetrics/map` 0.5.2, so the legend's colour
