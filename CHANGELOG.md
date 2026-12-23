@@ -1,3 +1,10 @@
+# atlas 0.17.4
+
+- **Builds from oceanmetrics/atlas v0.23.0** (2026-12-23; v0.21.0 before). A click or tap on the Atlas layer's colour bar
+  opens one chooser, the same one the Ocean Metrics apps use: the palettes, and Reversed (`apal=` in the link). Where the
+  layer is drawn by titiler, its four colormaps are offered, without Reversed. Nothing else changes for this instance; the
+  environmental layer and its colour scale choice are built for the Ocean Metrics instance only.
+
 # atlas 0.17.3
 
 - **Builds from oceanmetrics/atlas v0.21.0** (2026-12-22; v0.20.0 before). The Layers tab's "Data" row is now named
