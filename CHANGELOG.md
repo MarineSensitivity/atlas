@@ -1,3 +1,9 @@
+# atlas 0.17.5
+
+- **Builds from oceanmetrics/atlas v0.23.1** (2026-12-24; v0.23.0 before). The legend's colour bar labels its ends and its
+  middle on a phone, and the quarters too on a larger screen, five values in all (`@oceanmetrics/map` 0.10.3); before, it
+  showed its two ends.
+
 # atlas 0.17.4
 
 - **Builds from oceanmetrics/atlas v0.23.0** (2026-12-23; v0.21.0 before). A click or tap on the Atlas layer's colour bar
